@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116038225436",
+    "project_id": "droppoint-centralized",
+    "storage_bucket": "droppoint-centralized.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116038225436:android:6bbb3b9bc06c2d556b59d9",
+        "android_client_info": {
+          "package_name": "com.example.droppoint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJkVQtdv4xQ8egIHfxvNSNOZynMwa4UMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
